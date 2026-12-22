@@ -56,3 +56,6 @@
  html body #overview #stats .stat>.ico{width:28px!important;height:28px!important;top:9px!important;right:9px!important}
 }
 @media(max-width:390px){html body header.bar .brand{gap:7px!important}html body header.bar .seal{width:36px!important;height:36px!important}html body header.bar .barright{gap:3px!important;padding-right:0!important}html body header.bar .barright .btn{width:31px!important;min-width:31px!important;height:31px!important;min-height:31px!important}html body header.bar .brand b{font-size:11px!important;letter-spacing:0!important}}
+/* % hai số thập phân trong vòng Top 3: thu chữ cho vừa lòng vòng */
+html body #podium .rg i{font-size:11.5px!important;letter-spacing:-.3px!important}
+@media(max-width:600px){html body #podium .rg i{font-size:12px!important}}
