@@ -29,3 +29,30 @@
  html body .page #stats .stat>small span{white-space:normal!important;text-transform:none!important;letter-spacing:0!important;overflow:visible!important}
 }
 @media(max-width:390px){html body .page .dhead>b{white-space:nowrap!important;font-size:11.5px!important;letter-spacing:0!important}}
+@media(max-width:600px){html body #overview .ovhead,html body #overview .ovhead>*{min-width:0!important;max-width:100%!important}html body #overview .ovhead h1{font-size:clamp(18px,5.6vw,30px)!important}html body #overview #stats .stat>span{letter-spacing:0!important;font-size:12px!important}}
+@media(max-width:390px){html body #overview .ovhead>*{font-size:12px}html body #overview .ovhead>:last-child *{font-size:11.5px!important}}
+/* Phình Hồ: đầu trang gọn, chữ cỡ thường trên điện thoại/máy tính bảng (máy tính vẫn 80%) */
+@media(max-width:1023px){
+ html{zoom:1!important}
+ html body .bar{min-height:0!important}
+ html body .bar .wrap{min-height:0!important;padding-top:10px!important;padding-bottom:10px!important}
+}
+@media(max-width:600px){
+ html body nav.tabs .tab>span{white-space:nowrap!important}
+ html body nav.tabs .tab[data-page=units]>span,html body nav.tabs #lnkBtn>span,html body nav.tabs #aiBtn>span{font-size:0!important}
+ html body nav.tabs .tab>span::after{font-size:11px}
+ html body nav.tabs .tab[data-page=overview]>span{font-size:11px!important}
+ html body nav.tabs .tab[data-page=units]>span::after{content:"Đơn vị"}
+ html body nav.tabs #lnkBtn>span::after{content:"Liên kết"}
+ html body nav.tabs #aiBtn>span::after{content:"Trợ lý AI"}
+}
+@media(max-width:480px){html body header.bar .brand b{font-size:13px!important;line-height:1.25!important}html body header.bar .barright{gap:5px!important}}
+@media(max-width:600px){
+ html body header.bar .brand small{display:none!important}
+ html body header.bar .brand b{font-size:clamp(11.5px,3.3vw,14px)!important;line-height:1.3!important;letter-spacing:.01em!important}
+ html body header.bar .brand>div:last-child{padding-left:0!important}
+ html body header.bar .barright{padding-right:4px!important}
+ html body header.bar .barright .btn{width:34px!important;min-width:34px!important;height:34px!important;min-height:34px!important;padding:0!important}
+ html body #overview #stats .stat>.ico{width:28px!important;height:28px!important;top:9px!important;right:9px!important}
+}
+@media(max-width:390px){html body header.bar .brand{gap:7px!important}html body header.bar .seal{width:36px!important;height:36px!important}html body header.bar .barright{gap:3px!important;padding-right:0!important}html body header.bar .barright .btn{width:31px!important;min-width:31px!important;height:31px!important;min-height:31px!important}html body header.bar .brand b{font-size:11px!important;letter-spacing:0!important}}
